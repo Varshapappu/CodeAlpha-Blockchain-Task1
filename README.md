@@ -44,4 +44,4 @@ Returns the current counter value.
 
 ## Author
 
-Varsha
+Varsha.K.S
